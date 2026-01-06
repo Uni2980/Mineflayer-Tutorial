@@ -1,5 +1,5 @@
 const mineflayer = require('mineflayer')
-const fetch = require('node-fetch')
+const fetch = require('node-fetch').default
 
 // ====== 設定 ======
 const BOT_NAME = "BOT"         
